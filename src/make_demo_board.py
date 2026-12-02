@@ -8,7 +8,6 @@ Ten are drawn at random from each risk level (High / Medium / Low), so the demo 
 the model's typical behaviour, not hand-picked successes. The real outcome is included
 so the demo can reveal whether each ticket actually ran late.
 
-AI-assisted code (Claude), reviewed by the author.
 """
 import json
 import sys

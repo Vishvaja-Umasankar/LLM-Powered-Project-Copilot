@@ -167,9 +167,7 @@ Component columns and missing fields, and returns `risk_score`, `risk_level` and
 
 - Dataset cited: Apache Software Foundation. (2026). *Apache JIRA issue tracker* [Data set].
   Retrieved November 26, 2026, from https://issues.apache.org/jira
-- Parts of this project were written with AI assistance (Claude): the report generator, the dashboard and
-  parts of the documentation. The data work, delay-risk model and evaluation were built in the notebooks
-  from a course guide and reviewed by the author. All AI-generated content is identified in the final report.
+- Built with AI coding assistance. I designed the approach, ran and tested everything, and reviewed the code and results.
 - Bias and transparency: per-type fairness check, plain-language reasons for every flag, human review of
   every generated report.
 

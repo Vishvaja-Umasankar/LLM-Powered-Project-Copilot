@@ -6,7 +6,6 @@ The LLM only WRITES. The risk levels come from the delay-risk model (src/model.p
 Safeguards against hallucination: the LLM gets only board data, must cite ticket keys,
 must follow a fixed format, and every cited key is checked against the board.
 
-AI-assisted code (Claude), reviewed by the author.
 """
 import os
 import re

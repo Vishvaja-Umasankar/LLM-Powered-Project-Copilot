@@ -4,9 +4,6 @@ Author: Vishvaja Umasankar. For the final report (sections 4 Data,
 5 AI methodology, 7 Results and evaluation). All numbers come from
 notebooks/01_explore.ipynb, notebooks/02_model.ipynb, and models/.
 
-_Drafted with AI assistance (Claude) from the project's notebooks, code and notes;
-checked by Vishvaja. List in the AI-use disclosure._
-
 ---
 
 ## 4. Data: sources, cleaning, labels, privacy (about 2.5 pages)

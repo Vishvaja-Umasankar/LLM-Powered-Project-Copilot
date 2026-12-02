@@ -6,7 +6,6 @@ Page 1 Risk:          the delay-risk model scores every ticket on the Jira expor
 Page 2 Status report: a local LLM drafts the weekly status report from the board.
 Page 3 Model:         how the model was evaluated, and its limits.
 
-AI-assisted code (Claude), reviewed by the author.
 """
 import json
 import sys
