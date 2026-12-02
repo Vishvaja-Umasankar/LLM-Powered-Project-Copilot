@@ -1,0 +1,18 @@
+# Python virtual environment (each person makes their own)
+.venv/
+
+# Secrets: API keys live here, never on GitHub
+.env
+
+# Python and notebook clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Data snapshots can be large; share them outside Git if needed
+data/raw/*
+!data/raw/.gitkeep
+
+# Personal notes for Claude (not shared with the team)
+CLAUDE.local.md

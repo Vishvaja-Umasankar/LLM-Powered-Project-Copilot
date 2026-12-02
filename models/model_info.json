@@ -1,0 +1,33 @@
+{
+  "model": "logistic regression",
+  "decision_threshold": 0.33,
+  "delay_limit_days": {
+    "Bug": 43.2,
+    "Improvement": 82.9,
+    "New Feature": 118.3,
+    "Sub-task": 62.7,
+    "Task": 91.6,
+    "Technical Debt": 27.9,
+    "Test": 62.9
+  },
+  "features": {
+    "CAT": [
+      "issue_type",
+      "project",
+      "main_component"
+    ],
+    "NUM": [
+      "priority",
+      "title_len",
+      "desc_len",
+      "created_dow",
+      "n_components"
+    ],
+    "TEXT": "title"
+  },
+  "trained_on": "8377 Apache Jira tickets, created 2023-01-01 to 2025-06-24",
+  "risk_bands": {
+    "medium": 0.59,
+    "high": 0.7
+  }
+}
