@@ -195,4 +195,4 @@ I designed and built the technical system end to end:
 
 ## Author
 
-Vishvaja Umasankar. MAI 104 (AI Project Management), Seneca Polytechnic.
+Vishvaja Umasankar
