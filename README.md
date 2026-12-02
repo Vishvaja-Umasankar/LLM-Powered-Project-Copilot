@@ -37,6 +37,17 @@ Apache Jira (public REST API)            My Jira board (CSV export)
                               citation check ──► human edit ──► saved report
 ```
 
+## Screenshots
+
+**Risk tab:** every ticket scored, with the top 3 to watch and plain-language reasons.
+![Risk tab](docs/screenshots/01-risk.png)
+
+**Status report tab:** the LLM draft with checked ticket citations, ready for a human edit.
+![Status report tab](docs/screenshots/02-status-report.png)
+
+**Model tab:** how the model was trained, its metrics and its limits.
+![Model tab](docs/screenshots/03-model.png)
+
 ## Data
 
 - **Source:** Apache Software Foundation's public Jira (Kafka, Flink, Cassandra), pulled through
